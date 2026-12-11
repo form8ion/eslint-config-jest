@@ -27,7 +27,7 @@
     "provenance": true
   },
   "dependencies": {
-    "eslint-plugin-jest": "29.17.2",
+    "eslint-plugin-jest": "29.17.4",
     "typescript": "^7.0.0"
   },
   "devDependencies": {
